@@ -2,7 +2,7 @@
 
 > **Version:** v0.1 (initial draft)
 > **Date:** 2026-04-22
-> **Owner:** Haichuan Zhou
+> **Owner:** David Zhou
 > **Status:** Scope = Medium (7 sections). Failure Modes + Open Questions deferred to v1.0 per ADR.
 > **Next upgrade:** v0.5 after Stage 5 (LangGraph skeleton in place).
 
